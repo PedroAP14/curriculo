@@ -1,38 +1,44 @@
-/* You can add global styles to this file, and also import other style files */
-html, body {
-    background-color: #f4f4f4;
-    min-height: 100vh;
-    margin: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    color: #333;
-    line-height: 1.6;
-    display: flex;
-    flex-direction: column;
-   
-}
-
-.container{
-    flex: 1;
-    max-width: auto;
+.container {
+    max-width: 800px;
     margin: 0 auto;
-    padding: 0 16px;
-    min-height: 100%;
 }
 
-header{
-    display: flex;
-    align-items: center;
-    flex-direction: column;
+body {
+    padding: 8px;
 }
 
-main{
-    display: flex;
-    align-items: center;
-    flex-direction: column;
+h1 {
+    margin-bottom: 20px;
 }
 
-#sobremin{
+h2 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+p {
+    font-size: 17px;
     text-align: justify;
-    padding-left: 500px;
-    padding-right: 500px;
+}
+
+li {
+    font-size: 17px;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+}
+
+a:hover {
+    color: #0066cc;
+}
+
+.icones {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    margin-left: 4px;
 }
